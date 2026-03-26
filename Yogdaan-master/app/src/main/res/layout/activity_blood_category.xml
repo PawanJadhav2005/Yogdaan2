@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".BloodCategoryList"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        >
+    <androidx.appcompat.widget.Toolbar
+        android:layout_width="match_parent"
+        android:layout_height="?actionBarSize"
+        style="?actionBarStyle"
+        app:title="Blood Category"
+        android:id="@+id/bloodcategorytoolbar"
+        android:background="#52B156" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/MedicalHistory"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:text="Any Medical History  "
+        android:layout_marginTop="70dp"
+        android:layout_marginLeft="7dp"
+        android:layout_marginRight="7dp"/>
+
+
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="35dp"
+        android:background="@drawable/border1"
+        android:layout_marginLeft="7dp"
+        android:padding="5dp"
+        android:layout_marginRight="7dp"
+        android:layout_marginTop="7dp"
+        android:id="@+id/edtmedicalhistory"
+        android:hint="  e.g:Blood pressure,Diabeties...  "
+        android:textSize="15dp"
+        android:layout_below="@+id/MedicalHistory"/>
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/Height"
+
+        android:textSize="20dp"
+        android:textStyle="bold"
+        android:layout_marginRight="7dp"
+        android:text="Enter your Height  "
+        android:layout_marginTop="150dp"
+        android:layout_marginLeft="7dp"/>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="35dp"
+        android:layout_marginLeft="7dp"
+        android:layout_marginRight="7dp"
+        android:layout_marginTop="10dp"
+        android:padding="5dp"
+        android:background="@drawable/border1"
+        android:hint="  In Foot  "
+        android:textStyle="bold"
+        android:textSize="20dp"
+        android:inputType="number"
+        android:id="@+id/Heightinft"
+        android:layout_below="@+id/Height"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/Weight"
+        android:textSize="20dp"
+        android:textStyle="bold"
+        android:text="Enter your Weight  "
+        android:layout_marginTop="230dp"
+        android:layout_marginLeft="7dp"
+        android:layout_marginRight="7dp"/>
+
+
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="35dp"
+        android:layout_marginLeft="7dp"
+        android:layout_marginRight="7dp"
+        android:id="@+id/edit_weight"
+        android:padding="5dp"
+        android:background="@drawable/border1"
+        android:hint="  In kg  "
+        android:textStyle="bold"
+        android:layout_marginTop="10dp"
+        android:inputType="number"
+        android:textSize="20dp"
+        android:layout_below="@+id/Weight"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/linear"
+        android:layout_below="@+id/edit_weight"
+        android:orientation="horizontal">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginLeft="7dp"
+            android:layout_marginRight="7dp"
+            android:textSize="20dp"
+            android:text="Please Select Your Blood Group  "
+            android:layout_weight="1"
+            android:textStyle="bold"/>
+
+
+
+    <Spinner
+        android:layout_width="match_parent"
+        android:layout_height="30dp"
+        android:background="@drawable/border1"
+        android:padding="5dp"
+        android:layout_marginTop="20dp"
+        android:id="@+id/spinnerblood"
+        android:layout_weight="1"/>
+    </LinearLayout>
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/blooddate"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/border"
+        android:layout_centerHorizontal="true"
+        android:hint="Select the date on which you want to donate*"
+        android:layout_below="@+id/linear"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="35dp"
+        android:layout_below="@+id/blooddate"
+        android:background="@drawable/border1"
+        android:layout_marginRight="7dp"
+        android:layout_marginTop="15dp"
+        android:hint="  DATE  "
+        android:padding="5dp"
+        android:layout_marginLeft="7dp"
+        android:id="@+id/bloodselecteddate"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:textSize="20dp"
+        />
+
+    <Button
+        android:id="@+id/Donatebtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/border"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@+id/bloodselecteddate"
+        android:layout_marginLeft="150dp"
+        android:layout_marginTop="20dp"
+        android:text="DONATE"
+        android:textSize="15dp" />
+
+    </RelativeLayout>
+</ScrollView>
